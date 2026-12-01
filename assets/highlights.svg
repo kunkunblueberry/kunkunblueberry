@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 52" width="920" height="52" role="img" aria-label="Activity highlights">
+  <defs>
+    <style>
+      .pill { fill: #FBF6EC; stroke: #E6DAC4; stroke-width: 1.5; }
+      .txt  { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+              font-size: 13.5px; font-weight: 600; fill: #2E2A26; }
+      .num  { font-weight: 700; fill: #2F6F5E; }
+      @media (prefers-color-scheme: dark) {
+        .pill { fill: #231F1B; stroke: #38312A; }
+        .txt  { fill: #F5F1E8; }
+        .num  { fill: #CFE0A8; }
+      }
+    </style>
+  </defs>
+
+  <!-- Pill 1: Yearly contributions -->
+  <rect class="pill" x="14" y="8" width="218" height="36" rx="18"/>
+  <circle cx="34" cy="26" r="5" fill="#4E8A6B"/>
+  <text class="txt" x="48" y="31"><tspan class="num">1,250+</tspan> contributions / yr</text>
+
+  <!-- Pill 2: Upstream PRs -->
+  <rect class="pill" x="246" y="8" width="216" height="36" rx="18"/>
+  <circle cx="266" cy="26" r="5" fill="#F2D06B"/>
+  <text class="txt" x="280" y="31"><tspan class="num">80+</tspan> PRs across repos</text>
+
+  <!-- Pill 3: loopinfer -->
+  <rect class="pill" x="476" y="8" width="222" height="36" rx="18"/>
+  <circle cx="496" cy="26" r="5" fill="#C9768F"/>
+  <text class="txt" x="510" y="31">building <tspan class="num">loopinfer</tspan> (C++/CUDA)</text>
+
+  <!-- Pill 4: Upstream focus -->
+  <rect class="pill" x="712" y="8" width="194" height="36" rx="18"/>
+  <circle cx="732" cy="26" r="5" fill="#9FC29B"/>
+  <text class="txt" x="746" y="31">vLLM · Omni · Mooncake</text>
+</svg>

@@ -9,25 +9,28 @@
 </p>
 
 <p align="center">
-  <img src="./assets/dog.gif" alt="a small line-art dog" width="190">
+  <img src="./assets/dog.gif" alt="a small line-art dog" width="185">
+</p>
+
+<p align="center">
+  <img src="./assets/highlights.svg" alt="1,250+ contributions per year, 80+ PRs across repos, building loopinfer, vLLM · Omni · Mooncake" width="760">
 </p>
 
 <img src="./assets/divider.svg" alt="" width="100%">
 
 ### Selected Work
 
-- **LLM Inference Systems** — built and optimized inference runtimes across scheduling, KV cache, memory management, and model execution · `C++ / CUDA / Python`
-- **Prefix Cache & Cross-Stage Inference** — designed cache lifecycle and state-management abstractions for cross-stage intermediate-state reuse in multimodal inference · `vLLM / vLLM-Omni`
-- **Multimodal Serving & Scheduling** — worked on cross-stage execution, request batching, and scheduling for autoregressive and diffusion pipelines · `Distributed Inference / PyTorch`
-- **Diffusion Serving Sessions** — designing session scheduling, replica placement, and capacity reservation for AR-diffusion pipelines (ongoing RFC work in vllm-omni)
+- **[loopinfer](https://github.com/kunkunblueberry/loop)** *(formerly `loop`, 60+ PRs)* — native C++/CUDA inference runtime for looped neural networks: byte-level paged KV, prefix cache, CUDA Graph capture, Marlin SM80 W4A16, async self-speculation, and 4×A100 distributed MoE (`NCCL / NVLink IPC`)
+- **Multimodal & Diffusion Serving** — cross-stage prefix-cache lifecycle, duplex session cold-start budgeting, diffusion session replica placement, and step-history retention in `vLLM-Omni`
+- **Inference Kernels & Memory** — Dory BF16 / CUDA windowed Triton paths and PD serving in `vllm-rlt`; KV Store restore lifecycle state machine in `Mooncake`
 
 ### Open Source
 
-- **[vllm-project/vllm-omni](https://github.com/vllm-project/vllm-omni)** — cross-stage multimodal inference: prefix-cache upstream lifecycle (`#7920`), duplex session lifecycle & cold-start budgeting (`#9107`), TTS / benchmark / tool-delegation fixes (`#9029 #9101 #9149`); RFC in progress on diffusion session scheduling (`#9725 #9726`)
-- **[InferMatrixLab/vllm-rlt](https://github.com/InferMatrixLab/vllm-rlt)** — looped-transformer inference engine: integrated Nanbeige4.2 with PD serving (`#77`), scoped batch-selection protection (`#68`); RFC open on sparse decode attention for async self-speculation (`#157`)
-- **[kvcache-ai/Mooncake](https://github.com/kvcache-ai/Mooncake)** — KVCache-centric serving platform: restore lifecycle state machine and worker admission for the Store (`#4736`)
-- **[verl-project/verl-omni](https://github.com/verl-project/verl-omni)** — multimodal RL training: honor-or-reject rollout expert parallelism (`#823`); DiffusionOPSD on-policy self-distillation in review (`#779`)
-- **[ThinkFlowLab/OpenDirector](https://github.com/ThinkFlowLab/OpenDirector)** — 12 merged PRs hardening an open-source video-generation pipeline: state-consistency bugfixes, browser test matrix for MP4 export, UTF-8 contract fixes, validation docs
+- **[vllm-project/vllm-omni](https://github.com/vllm-project/vllm-omni)** — prefix-cache lifecycle (`#7920`), duplex session & cold-start budgeting (`#9107`), TTS / benchmark / tool-delegation fixes (`#9029 #9101 #9149`), diffusion session placement & step-history retention (`#9817 #9821`), Hy-Nomas on-device quantization (`#10113`); ongoing RFCs on diffusion step dispatch & world-model serving (`#10366 #11233`)
+- **[InferMatrixLab/vllm-rlt](https://github.com/InferMatrixLab/vllm-rlt)** — Nanbeige4.2 PD serving (`#77`), scoped batch-selection protection (`#68`), Dory BF16 baseline & CUDA windowed Triton path (`#177 #178`)
+- **[kvcache-ai/Mooncake](https://github.com/kvcache-ai/Mooncake)** — Store restore lifecycle state machine and worker admission (`#4736`)
+- **[verl-project/verl-omni](https://github.com/verl-project/verl-omni)** — honor-or-reject rollout expert parallelism (`#823`); DiffusionOPSD on-policy self-distillation (`#779`)
+- **[ThinkFlowLab/OpenDirector](https://github.com/ThinkFlowLab/OpenDirector)** — 18 merged PRs across pipeline state consistency, media export performance, browser test matrix, and UTF-8 contracts
 
 <img src="./assets/divider.svg" alt="" width="100%">
 
@@ -39,13 +42,11 @@
   <img alt="a snake eating my contribution graph" src="https://raw.githubusercontent.com/kunkunblueberry/kunkunblueberry/output/github-contribution-grid-snake.svg" width="100%">
 </picture>
 
-<!-- 3D 图里 action 自带一个按仓库主语言统计的饼图，会把这个 profile 讲反（见 .github/strip-lang-pie.py），
-     workflow 已把它剥掉。
-     注意：raw.githubusercontent 按「路径」缓存、忽略 query string，camo 也按 URL 缓存，
-     所以改了图内容必须换「文件名」（不是加 ?v=），否则页面会继续显示旧图。 -->
-<img alt="3D isometric contribution graph" src="https://raw.githubusercontent.com/kunkunblueberry/kunkunblueberry/profile-3d/contrib-3d.svg" width="100%">
-
-<img alt="Language mix: Python 30%, C++ 53%, CUDA 12%, Shell 2%, C 1.5%, HTML 1%, other 0.5%" src="./assets/lang-mix.svg" width="100%">
+<!-- 3D 图左下角原本的语言饼图按仓库主语言统计、会严重失真，因此由
+     .github/strip-lang-pie.py 替换为从雷达图实时数值生成的 Activity Breakdown 卡片，
+     同时去掉底部的 0 ★ 0 ⑂ 计数。
+     改图名（contrib-3d-v2.svg）用于绕过 raw.githubusercontent / camo 的路径缓存。 -->
+<img alt="3D isometric contribution graph with activity breakdown" src="https://raw.githubusercontent.com/kunkunblueberry/kunkunblueberry/profile-3d/contrib-3d-v2.svg" width="100%">
 
 <img src="./assets/divider.svg" alt="" width="100%">
 
