@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 48" width="880" height="48" role="img" aria-label="Tech stack: C++20, CUDA, Python, PyTorch, Triton, FlashInfer, vLLM, NCCL">
+  <defs>
+    <style>
+      .pill { fill: #FBF6EC; stroke: #E6DAC4; stroke-width: 1.4; }
+      .txt  { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace;
+              font-size: 12.5px; font-weight: 600; fill: #2E2A26; }
+      @media (prefers-color-scheme: dark) {
+        .pill { fill: #231F1B; stroke: #38312A; }
+        .txt  { fill: #F5F1E8; }
+      }
+    </style>
+  </defs>
+
+  <rect class="pill" x="8"   y="8" width="86"  height="32" rx="16"/><circle cx="24"  cy="24" r="4" fill="#4E8A6B"/><text class="txt" x="35"  y="28.5">C++20</text>
+  <rect class="pill" x="104" y="8" width="78"  height="32" rx="16"/><circle cx="120" cy="24" r="4" fill="#C9768F"/><text class="txt" x="131" y="28.5">CUDA</text>
+  <rect class="pill" x="192" y="8" width="92"  height="32" rx="16"/><circle cx="208" cy="24" r="4" fill="#9FC29B"/><text class="txt" x="219" y="28.5">Python</text>
+  <rect class="pill" x="294" y="8" width="102" height="32" rx="16"/><circle cx="310" cy="24" r="4" fill="#F2D06B"/><text class="txt" x="321" y="28.5">PyTorch</text>
+  <rect class="pill" x="406" y="8" width="92"  height="32" rx="16"/><circle cx="422" cy="24" r="4" fill="#C9768F"/><text class="txt" x="433" y="28.5">Triton</text>
+  <rect class="pill" x="508" y="8" width="122" height="32" rx="16"/><circle cx="524" cy="24" r="4" fill="#4E8A6B"/><text class="txt" x="535" y="28.5">FlashInfer</text>
+  <rect class="pill" x="640" y="8" width="80"  height="32" rx="16"/><circle cx="656" cy="24" r="4" fill="#F2D06B"/><text class="txt" x="667" y="28.5">vLLM</text>
+  <rect class="pill" x="730" y="8" width="142" height="32" rx="16"/><circle cx="746" cy="24" r="4" fill="#9FC29B"/><text class="txt" x="757" y="28.5">NCCL / NVLink</text>
+</svg>

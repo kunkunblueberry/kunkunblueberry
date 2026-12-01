@@ -16,6 +16,10 @@
   <img src="./assets/highlights.svg" alt="1,250+ contributions per year, 80+ PRs across repos, building loopinfer, vLLM · Omni · Mooncake" width="760">
 </p>
 
+<p align="center">
+  <img src="./assets/stack.svg" alt="Tech stack: C++20, CUDA, Python, PyTorch, Triton, FlashInfer, vLLM, NCCL / NVLink" width="720">
+</p>
+
 <img src="./assets/divider.svg" alt="" width="100%">
 
 ### Selected Work
@@ -48,6 +52,10 @@
      改图名（contrib-3d-v2.svg）用于绕过 raw.githubusercontent / camo 的路径缓存。 -->
 <img alt="3D isometric contribution graph with activity breakdown" src="https://raw.githubusercontent.com/kunkunblueberry/kunkunblueberry/profile-3d/contrib-3d-v2.svg" width="100%">
 
+<p align="center">
+  <img src="./assets/lang-mix.svg" alt="Language breakdown: C++ 64.9%, CUDA 21.2%, Java 6.7%, Python 4.7%, C / Build / Other 2.5%" width="680">
+</p>
+
 <img src="./assets/divider.svg" alt="" width="100%">
 
 ### Elsewhere
@@ -56,3 +64,6 @@
 | :-- | :-- |
 | **GitHub** | **[@kunkunblueberry](https://github.com/kunkunblueberry)** |
 | **Email** | **[kunkunblueberry@gmail.com](mailto:kunkunblueberry@gmail.com)** |
+| **Views** | ![Profile views](https://komarev.com/ghpvc/?username=kunkunblueberry&color=4E8A6B&style=flat-square&label=profile+views) |
+
+<img src="./assets/footer.svg" alt="" width="100%">
