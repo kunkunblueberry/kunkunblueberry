@@ -24,17 +24,17 @@
 
 ### Selected Work
 
-- **[loopinfer](https://github.com/kunkunblueberry/loop)** *(formerly `loop`, 60+ PRs)* — native C++/CUDA inference runtime for looped neural networks: byte-level paged KV, prefix cache, CUDA Graph capture, Marlin SM80 W4A16, async self-speculation, and 4×A100 distributed MoE (`NCCL / NVLink IPC`)
+- **[loopinfer](https://github.com/kunkunblueberry/loop)** — native C++/CUDA inference runtime for looped neural networks: byte-level paged KV, prefix cache, CUDA Graph capture, Marlin SM80 W4A16, async self-speculation, and 4×A100 distributed MoE (`NCCL / NVLink IPC`)
 - **Multimodal & Diffusion Serving** — cross-stage prefix-cache lifecycle, duplex session cold-start budgeting, diffusion session replica placement, and step-history retention in `vLLM-Omni`
 - **Inference Kernels & Memory** — Dory BF16 / CUDA windowed Triton paths and PD serving in `vllm-rlt`; KV Store restore lifecycle state machine in `Mooncake`
 
 ### Open Source
 
-- **[vllm-project/vllm-omni](https://github.com/vllm-project/vllm-omni)** — prefix-cache lifecycle (`#7920`), duplex session & cold-start budgeting (`#9107`), TTS / benchmark / tool-delegation fixes (`#9029 #9101 #9149`), diffusion session placement & step-history retention (`#9817 #9821`), Hy-Nomas on-device quantization (`#10113`); ongoing RFCs on diffusion step dispatch & world-model serving (`#10366 #11233`)
-- **[InferMatrixLab/vllm-rlt](https://github.com/InferMatrixLab/vllm-rlt)** — Nanbeige4.2 PD serving (`#77`), scoped batch-selection protection (`#68`), Dory BF16 baseline & CUDA windowed Triton path (`#177 #178`)
-- **[kvcache-ai/Mooncake](https://github.com/kvcache-ai/Mooncake)** — Store restore lifecycle state machine and worker admission (`#4736`)
-- **[verl-project/verl-omni](https://github.com/verl-project/verl-omni)** — honor-or-reject rollout expert parallelism (`#823`); DiffusionOPSD on-policy self-distillation (`#779`)
-- **[ThinkFlowLab/OpenDirector](https://github.com/ThinkFlowLab/OpenDirector)** — 18 merged PRs across pipeline state consistency, media export performance, browser test matrix, and UTF-8 contracts
+- **[vllm-project/vllm-omni](https://github.com/vllm-project/vllm-omni)** — cross-stage prefix-cache lifecycle, duplex session & cold-start budgeting, diffusion session placement & step-history retention, Hy-Nomas on-device chunk quantization, TTS / benchmark / tool-delegation fixes, and ongoing work on diffusion step dispatch & world-model serving
+- **[InferMatrixLab/vllm-rlt](https://github.com/InferMatrixLab/vllm-rlt)** — Nanbeige4.2 PD serving integration, scoped batch-selection protection, and Dory BF16 baseline & CUDA windowed Triton path
+- **[kvcache-ai/Mooncake](https://github.com/kvcache-ai/Mooncake)** — Store restore lifecycle state machine and worker admission
+- **[verl-project/verl-omni](https://github.com/verl-project/verl-omni)** — honor-or-reject rollout expert parallelism and DiffusionOPSD on-policy self-distillation
+- **[ThinkFlowLab/OpenDirector](https://github.com/ThinkFlowLab/OpenDirector)** — video-generation pipeline state consistency, media export performance, browser test matrix, and UTF-8 contract hardening
 
 <img src="./assets/divider.svg" alt="" width="100%">
 
